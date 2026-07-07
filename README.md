@@ -36,9 +36,9 @@ a weighted loss (compatible with most existing loss-based objectives); the lower
 modulates them to maximize the correlation between the aggregated and the per-task
 updates:
 
-$$
+```
 min_θ  Σ_i ω_i · ℓ_i(θ)      s.t.   θ* ∈ argmax_θ  Σ_i C(∇_θs ℓ_i , d)
-$$
+```
 
 Because loss-based methods cannot access distinct gradient directions, ECO introduces a
 **co-aligned proxy** `ρ_i` — the Pearson correlation between each task's loss change and
